@@ -16,7 +16,9 @@
   </div>
 </div>
 
+<!--
 [![Mardon's GitHub stats](https://github-readme-stats.vercel.app/api?username=mardonzarifjonov&show_icons=true&theme=react)](https://github.com/anuraghazra/github-readme-stats)
+-->
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mardon-zarifjonov/)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MardonZarifjonov)
