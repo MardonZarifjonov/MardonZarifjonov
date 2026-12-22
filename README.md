@@ -26,6 +26,17 @@ Industries: medical education, e-learning, sales automation, content creation, l
 <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/>
 </p>
 
+#### Tools and AI agents
+
+<p>
+<img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/>
+<img src="https://github.com/devicons/devicon/blob/master/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="40" height="40"/>
+<img src="https://github.com/devicons/devicon/blob/master/icons/vitest/vitest-original.svg" alt="Vitest" title="Vitest" width="40" height="40"/>
+<img src="https://github.com/devicons/devicon/blob/master/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="40" height="40"/>
+<img src="https://github.com/devicons/devicon/blob/master/icons/claudecode/claudecode-original.svg" alt="Claude Code" title="Claude Code" width="40" height="40"/>
+<img src="https://github.com/devicons/devicon/blob/master/icons/codex/codex-original.svg" alt="OpenAI Codex" title="OpenAI Codex" width="40" height="40"/>
+</p>
+
 #### Contact
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mardon-zarifjonov/)
